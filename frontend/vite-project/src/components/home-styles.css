@@ -1,0 +1,60 @@
+.home-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff9f1c, #2ec4b6);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+
+/* Glass card */
+.home-card {
+  background: rgba(255, 255, 255, 0.25);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  padding: 45px 40px;
+  width: 100%;
+  max-width: 440px;
+  border-radius: 18px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+
+.home-card h2 {
+  margin-bottom: 12px;
+  color: #1f2937;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+
+.home-card p {
+  color: #1f2937;
+  margin-bottom: 30px;
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+
+/* Logout button */
+.home-card button {
+  padding: 12px 32px;
+  background: linear-gradient(135deg, #ff9f1c, #ffbf69);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+
+.home-card button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #ff8c00, #ffa94d);
+  box-shadow: 0 6px 15px rgba(255, 159, 28, 0.5);
+}
